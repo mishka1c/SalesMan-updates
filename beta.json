@@ -1,14 +1,19 @@
 {
-  "versionCode": 10580,
-  "versionName": "1.5.80",
-  "apkUrl": "https://salesmanupd.bizon.rv.ua/get/d7e4e908-6f6f-4e70-8bc4-cc1d325a52cc/app.apk",
-  "sha256": "15f11a9a77801d2052d493e70dd9fea03351c7c154840a10546939a4717aaae8",
-  "changelog": "- Налаштування → Вигляд → «Стиль залишку і ціни»: вибір вигляду залишку (зелена чи синя плашка, контур, кольоровий текст, просто жирні) і ціни (звичайна, велика, чорна, на плашці) з переглядом",
+  "versionCode": 10581,
+  "versionName": "1.5.81",
+  "apkUrl": "https://salesmanupd.bizon.rv.ua/get/71efbc0d-e4e9-4b11-831c-c9e7cf17a303/app.apk",
+  "sha256": "53b38fe103e5ac411f49bbaf81166842d8acdc6364fd0ed9bb8681e0885fb499",
+  "changelog": "- Борги: залишок у вікні оплати більше не зменшується вдруге на вже відправлену оплату",
   "mandatory": false,
   "packageName": "com.salesman.app",
   "certSha256": "50d44a769c33e46923ce79f5d0c9a2925116f45ff20367916818f3b44afc1c81",
-  "publishedAt": "2026-12-03T00:00:12Z",
+  "publishedAt": "2026-12-08T13:51:49Z",
   "history": [
+    {
+      "versionCode": 10581,
+      "versionName": "1.5.81",
+      "changelog": "- Борги: залишок у вікні оплати більше не зменшується вдруге на вже відправлену оплату"
+    },
     {
       "versionCode": 10580,
       "versionName": "1.5.80",
